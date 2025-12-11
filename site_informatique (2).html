@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Introduction à l'Informatique</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+      background: #000000;
+      color: #333;
+      line-height: 1.6;
+    }
+    header {
+      background: #6a0dad;
+      color: white;
+      padding: 20px;
+      text-align: center;
+    }
+    section {
+      padding: 20px;
+      max-width: 900px;
+      margin: auto;
+      background: #1a1a1a; color: #e6e6e6;
+      margin-top: 20px;
+      border-radius: 10px;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+    }
+    h2 {
+      color: #6a0dad;
+    }
+    footer {
+      text-align: center;
+      padding: 15px;
+      background: #6a0dad;
+      color: white;
+      margin-top: 30px;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAABAAAAAYACAIAAABn4K39AAEAAElEQVR4nFx926L...gkBBEESWkn+O2AAAAJISIL/UYSWnBm+qwEEEfSfknqBfDiWIvMnEPJVgvJPIFag" alt="Logo Andoo" style="width:140px; margin-bottom:10px;" />
+    <h1>Andoo de Fichiers</h1>
+    <p>Apprenez à organiser et gérer vos fichiers facilement</p>
+  </header>
+
+  
+
+  
+
+  
+
+  
+
+  <section>
+    <h2>C'est quoi l'Andoo de fichiers ?</h2>
+    <p>L'andoo de fichiers est l'art d'organiser, structurer et manipuler les fichiers et dossiers sur un ordinateur. Cela inclut :</p>
+    <ul>
+      <li><strong>La création</strong> de dossiers pour classer les documents.</li>
+      <li><strong>La hiérarchie</strong> des répertoires pour mieux s’y retrouver.</li>
+      <li><strong>Le nommage correct</strong> des fichiers pour les identifier facilement.</li>
+      <li><strong>Les opérations essentielles</strong> : copier, coller, déplacer, supprimer, renommer.</li>
+      <li><strong>La sauvegarde</strong> des données pour éviter les pertes.</li>
+    </ul>
+    <p>Une bonne gestion de fichiers permet de gagner du temps, d’éviter les erreurs et de travailler plus efficacement.</p>
+  </section>
+
+  <section>
+    <h2>Pourquoi l'Andoo de fichiers est important ?</h2>
+    <p>Dans la vie numérique quotidienne, savoir organiser ses fichiers est essentiel :</p>
+    <ul>
+      <li>✔ Pour retrouver rapidement un document.</li>
+      <li>✔ Pour éviter la duplication inutile des fichiers.</li>
+      <li>✔ Pour garder un ordinateur propre et facile à utiliser.</li>
+      <li>✔ Pour faciliter le travail en groupe ou en classe.</li>
+      <li>✔ Pour réduire les risques de perte de données.</li>
+    </ul>
+    <p>C’est une compétence indispensable dans le monde professionnel comme à l’école.</p>
+  </section> ?</h2>
+    <p>L'andoo de fichiers consiste à organiser, classer et gérer les fichiers sur un ordinateur de manière efficace et logique.</p>
+  </section>
+
+  <section>
+    <h2>Quiz interactif</h2>
+    <p>Répondez aux questions et obtenez votre score automatiquement :</p>
+
+    <div id="quiz">
+      <p><strong>1. À quoi sert un dossier ?</strong></p>
+      <input type="radio" name="q1" value="correct"> À organiser des fichiers<br>
+      <input type="radio" name="q1" value="wrong"> À supprimer des fichiers<br><br>
+
+      <p><strong>2. Copier un fichier signifie :</strong></p>
+      <input type="radio" name="q2" value="wrong"> Le déplacer<br>
+      <input type="radio" name="q2" value="correct"> En créer un double<br><br>
+
+      <p><strong>3. Comment retrouver un fichier rapidement ?</strong></p>
+      <input type="radio" name="q3" value="correct"> En utilisant la barre de recherche<br>
+      <input type="radio" name="q3" value="wrong"> En cliquant sur tous les dossiers au hasard<br><br>
+
+      <button onclick="corrigerQuiz()">Valider</button>
+      <p id="resultat" style="margin-top:15px; font-weight:bold;"></p>
+    </div>
+
+    <script>
+      function corrigerQuiz() {
+        let score = 0;
+        document.querySelectorAll('#quiz input[type=radio]').forEach(r=>{
+          if(r.checked && r.value === 'correct') score++;
+        });
+        document.getElementById('resultat').innerText = "Votre score : " + score + "/3";
+      }
+    </script>
+  </section>
+
+  <section>
+    <h2>Exercices pratiques</h2>
+    <ul>
+      <li>Créer un dossier nommé « Cours » et y ajouter 3 fichiers.</li>
+      <li>Déplacer un fichier d'un dossier à un autre.</li>
+      <li>Renommer un fichier selon sa date de création.</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>Images explicatives</h2>
+    <p>Voici une illustration simple du classement des fichiers :</p>
+    <img src="https://upload.wikimedia.org/wikipedia/commons/4/4e/File_system_structure.png" alt="Structure fichiers" style="width:100%; border-radius:10px;">
+  </section>
+
+  <section>
+    <h2>Liens vers des exercices en ligne</h2>
+    <ul>
+      <li><a href="https://www.courstechinfo.com/exercices-fichiers" target="_blank">Exercices sur la gestion de fichiers</a></li>
+      <li><a href="https://www.educationinformatique.com/entrainement" target="_blank">Entraînement à l'organisation de dossiers</a></li>
+      <li><a href="https://pix.fr" target="_blank">Exercices officiels PIX</a></li>
+    </ul>
+  </section>
+
+  <footer>
+    Site créé pour les élèves — © 2025
+  </footer>
+</body>
+</html>
